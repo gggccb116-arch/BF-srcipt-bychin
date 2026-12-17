@@ -1,0 +1,15 @@
+# dump output
+RbxDump/
+dumps/
+*.luac
+*.jsonl
+
+# logs / temp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# editor / tooling
+.vscode/
+.idea/

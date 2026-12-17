@@ -1,0 +1,24 @@
+วิธีอัปขึ้น GitHub (ไม่ต้องใช้ git command)
+
+วิธีที่ 1 — ลากวางบนเว็บ (เร็วสุด ~30 วิ)
+1. เข้า https://github.com/new
+2. Repository name: rbx-toolkit   |  Public หรือ Private ก็ได้  |  กด Create repository
+3. ในหน้าใหม่ เลือก "uploading an existing file"
+4. แตกไฟล์ rbx-toolkit-github.zip ออกมา แล้วลาก "ไฟล์ข้างในทั้งหมด" (ไม่ใช่ตัวโฟลเดอร์) ไปวาง
+   - README.md
+   - dump.lua
+   - remote_spy.lua
+   - LICENSE
+   - .gitignore   (ถ้าลากไม่ได้ ให้กด "choose your files" แล้วเลือกให้ครบ)
+5. กด Commit changes → เสร็จ
+
+วิธีที่ 2 — ใช้ git บนเครื่องคุณ
+  git init
+  git add .
+  git commit -m "init: RBX Toolkit (dumper + remote spy)"
+  git branch -M main
+  git remote add origin https://github.com/<ชื่อคุณ>/rbx-toolkit.git
+  git push -u origin main
+
+หมายเหตุ: ไฟล์ในโฟลเดอร์ .gitignore ไม่โชว์ใน File Explorer ปกติ
+ให้เปิด "แสดงไฟล์ที่ซ่อนอยู่" ก่อน ถึงจะเห็นและลากอัปได้
